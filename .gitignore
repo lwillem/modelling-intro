@@ -11,6 +11,7 @@ Rmd/figure/
 scratch.R
 flu_hh.jpg
 Rmd/*.html
+!Rmd/toc_home_link.html
 TODO.md
 .positai
 flu_hh.txt
